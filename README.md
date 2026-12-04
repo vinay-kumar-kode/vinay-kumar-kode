@@ -4,7 +4,6 @@
 
 </div>
 
-<h2 align="center">🔐 Building Security-Focused Systems</h2>
 
 <p align="center">
 <img src="https://img.shields.io/badge/Cybersecurity-Student-7c3aed?style=for-the-badge&amp;logo=hackthebox&amp;logoColor=white"/>
